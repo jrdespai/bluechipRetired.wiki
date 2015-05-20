@@ -14,6 +14,15 @@ Creating code inserts record > Message Table > teamprofile/playerprofile page qu
 * The relationship between a message record and player and team records is 1 to 1. This means that each single message record in the message table can only be displayed to 0 or 1 players and 0 or 1 teams.
 * The id field in the message table allows you to easily delete a message record if message id can be ascertained
 
+##Files Affected
+* schedule.php
+* schedulegame.php
+* functions.php
+  * runQuery
+  * getMessages
+  * displayChallengeMessages (formerly displayMessages)
+
+* teamprofile.php
 
 ##LAST EDIT
 * JRD - 5/20/15
