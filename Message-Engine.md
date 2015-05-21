@@ -24,7 +24,7 @@ Creating code inserts record > Message Table > teamprofile/playerprofile page qu
 * teamprofile.php
 
 ##Styling
-The message inbox on the team profile page uses a bootstrap table to display the messages.  Each message is saved with enclosing html <tr> and <td> tags into the messages table, and then is displayed in the messages inbox.
+The message inbox on the team profile page uses a bootstrap table to display the messages.  Each message is saved with enclosing html tr and td tags into the messages table, and then is displayed in the messages inbox.
 
 ##EDITS
 * JRD - 5/20/15
