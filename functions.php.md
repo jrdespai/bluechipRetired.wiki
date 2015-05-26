@@ -9,5 +9,5 @@
 * getFilePrefix(__FILE__)
 * The __FILE__ constant is passed to the function so that the function can know what page to use when building the prefix string
 
-####Created/Edited:
+####Created/Edited
 * JRD 5-26-15  
