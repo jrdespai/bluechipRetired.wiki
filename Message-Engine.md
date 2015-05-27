@@ -4,9 +4,12 @@ The message engine is the workflow/process flow that allows messages for users o
 
 
 ##USAGE
+
 ###Functions
+
 ####insertMessage(body, linkString, buttonText, player, team, conn)
 * This will insert a message into the message table with the passed arguements and structure it appropriately for the message inbox
+
 #####Parameters:
 * body
  * This is the string that will be displayed in the message body in the inbox
@@ -20,14 +23,18 @@ The message engine is the workflow/process flow that allows messages for users o
  * Team ID of the team that the message is intended for.  If no team is to receive the message, pass an empty string -- ''
 * conn
  * Database connection variable
+
 ####deleteMessage(messageID, conn)
 * This will delete the message with the id passed as an argument from the message table
+
 #####Parameters:
 * messageId
  * Message ID of the message to be deleted
 * conn
  * database connection variable
+
 ####getMessages
+
 ####displayChallengeMessages (formerly displayMessages)
 
 ###Flow
