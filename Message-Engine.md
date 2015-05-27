@@ -4,6 +4,32 @@ The message engine is the workflow/process flow that allows messages for users o
 
 
 ##USAGE
+###Functions
+####insertMessage(body, linkString, buttonText, player, team, conn)
+* This will insert a message into the message table with the passed arguements and structure it appropriately for the message inbox
+#####Parameters:
+* body
+ * This is the string that will be displayed in the message body in the inbox
+* linkString
+ * All messages should come with a button that is a link to an action or form.  The link string is passed in this varible
+* buttonText
+ * Text to be displayed on the button
+* player
+ * Player ID of the player that the message is intended for.  If no player is to receive the message, pass an empty string -- ''
+* team
+ * Team ID of the team that the message is intended for.  If no team is to receive the message, pass an empty string -- ''
+* conn
+ * Database connection variable
+####deleteMessage(messageID, conn)
+* This will delete the message with the id passed as an argument from the message table
+#####Parameters:
+* messageId
+ * Message ID of the message to be deleted
+* conn
+ * database connection variable
+####getMessages
+####displayChallengeMessages (formerly displayMessages)
+
 ###Flow
 Save message (including HTML tags) into the 'body' field in the message table.  Assign the appropriate player ID (from player table) and team ID (from team table) to the playerId and teamId fields of the record.  The id's entered in these fields will dictate who the message is displayed to.  
 
@@ -17,16 +43,19 @@ Creating code inserts record > Message Table > teamprofile/playerprofile page qu
 * schedule.php
 * schedulegame.php
 * functions.php
-  * runQuery
-  * getMessages
-  * displayChallengeMessages (formerly displayMessages)
 * teamprofile.php
 * playerprofile.php
+* adduserteam.php
+* declineuserteam.php
+* sendplayerrequest.php
+* findteam.php
+*confirmaddplayer.php
 
 ##Styling
-The message inbox on the team profile page uses a bootstrap table to display the messages.  Each message is saved with enclosing html tr and td tags into the messages table, and then is displayed in the messages inbox.
+The message inbox on the team profile page uses a bootstrap table to display the messages.  Each message is saved with enclosing html tr and td tags into the messages table, and then is displayed in the messages inbox.  There is some custom styling in styles.css
 
 ##EDITS
 * JRD - 5/20/15
 * JRD - 5/21/15 - Styling inbox to be a table
 * JRD - 5/26/15 - Updated for implementation of message functionality on the playerprofile page
+* JRD - 5/27/15 - Addition of insertMessage and deleteMessage functions
