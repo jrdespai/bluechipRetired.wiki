@@ -18,7 +18,7 @@
 ####Parameters
 * $id
  * Id of the modal box to be created.  This is id should be the value of the href attribute that opens the modal, but it should be proceeded by a '#' character.
- * ex - <a href="#confirmModal" data-toggle="modal">Subscribe!</a>
+ * ex - \<a href="#confirmModal" data-toggle="modal"\>Subscribe!\</a\>
 * $header
  * Text to be used as the title/header of the modal box
 * $body
